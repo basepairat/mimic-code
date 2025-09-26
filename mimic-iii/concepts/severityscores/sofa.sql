@@ -268,3 +268,5 @@ FROM `physionet-data.mimiciii_clinical.icustays` ie
 left join scorecalc s
   on ie.icustay_id = s.icustay_id
 order by ie.icustay_id;
+
+-- Edit
